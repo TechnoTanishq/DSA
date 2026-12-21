@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0491-non-decreasing-subsequences](https://github.com/TechnoTanishq/DSA/tree/master/0491-non-decreasing-subsequences) |
 | [0525-contiguous-array](https://github.com/TechnoTanishq/DSA/tree/master/0525-contiguous-array) |
 | [0605-can-place-flowers](https://github.com/TechnoTanishq/DSA/tree/master/0605-can-place-flowers) |
+| [0695-max-area-of-island](https://github.com/TechnoTanishq/DSA/tree/master/0695-max-area-of-island) |
 | [0835-image-overlap](https://github.com/TechnoTanishq/DSA/tree/master/0835-image-overlap) |
 | [0930-binary-subarrays-with-sum](https://github.com/TechnoTanishq/DSA/tree/master/0930-binary-subarrays-with-sum) |
 | [0934-shortest-bridge](https://github.com/TechnoTanishq/DSA/tree/master/0934-shortest-bridge) |
@@ -212,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/TechnoTanishq/DSA/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/TechnoTanishq/DSA/tree/master/0200-number-of-islands) |
 | [0221-maximal-square](https://github.com/TechnoTanishq/DSA/tree/master/0221-maximal-square) |
+| [0695-max-area-of-island](https://github.com/TechnoTanishq/DSA/tree/master/0695-max-area-of-island) |
 | [0835-image-overlap](https://github.com/TechnoTanishq/DSA/tree/master/0835-image-overlap) |
 | [0934-shortest-bridge](https://github.com/TechnoTanishq/DSA/tree/master/0934-shortest-bridge) |
 | [0980-unique-paths-iii](https://github.com/TechnoTanishq/DSA/tree/master/0980-unique-paths-iii) |
@@ -235,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/TechnoTanishq/DSA/tree/master/0200-number-of-islands) |
 | [0210-course-schedule-ii](https://github.com/TechnoTanishq/DSA/tree/master/0210-course-schedule-ii) |
 | [0337-house-robber-iii](https://github.com/TechnoTanishq/DSA/tree/master/0337-house-robber-iii) |
+| [0695-max-area-of-island](https://github.com/TechnoTanishq/DSA/tree/master/0695-max-area-of-island) |
 | [0934-shortest-bridge](https://github.com/TechnoTanishq/DSA/tree/master/0934-shortest-bridge) |
 | [1202-smallest-string-with-swaps](https://github.com/TechnoTanishq/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/TechnoTanishq/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -379,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/TechnoTanishq/DSA/tree/master/0200-number-of-islands) |
 | [0210-course-schedule-ii](https://github.com/TechnoTanishq/DSA/tree/master/0210-course-schedule-ii) |
+| [0695-max-area-of-island](https://github.com/TechnoTanishq/DSA/tree/master/0695-max-area-of-island) |
 | [0934-shortest-bridge](https://github.com/TechnoTanishq/DSA/tree/master/0934-shortest-bridge) |
 | [1202-smallest-string-with-swaps](https://github.com/TechnoTanishq/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/TechnoTanishq/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -447,6 +451,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/TechnoTanishq/DSA/tree/master/0200-number-of-islands) |
+| [0695-max-area-of-island](https://github.com/TechnoTanishq/DSA/tree/master/0695-max-area-of-island) |
 | [1202-smallest-string-with-swaps](https://github.com/TechnoTanishq/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/TechnoTanishq/DSA/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/TechnoTanishq/DSA/tree/master/1267-count-servers-that-communicate) |
