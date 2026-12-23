@@ -84,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0491-non-decreasing-subsequences](https://github.com/TechnoTanishq/DSA/tree/master/0491-non-decreasing-subsequences) |
 | [0525-contiguous-array](https://github.com/TechnoTanishq/DSA/tree/master/0525-contiguous-array) |
 | [0648-replace-words](https://github.com/TechnoTanishq/DSA/tree/master/0648-replace-words) |
+| [0677-map-sum-pairs](https://github.com/TechnoTanishq/DSA/tree/master/0677-map-sum-pairs) |
 | [0930-binary-subarrays-with-sum](https://github.com/TechnoTanishq/DSA/tree/master/0930-binary-subarrays-with-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/TechnoTanishq/DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/TechnoTanishq/DSA/tree/master/1358-number-of-substrings-containing-all-three-characters) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0241-different-ways-to-add-parentheses](https://github.com/TechnoTanishq/DSA/tree/master/0241-different-ways-to-add-parentheses) |
 | [0647-palindromic-substrings](https://github.com/TechnoTanishq/DSA/tree/master/0647-palindromic-substrings) |
 | [0648-replace-words](https://github.com/TechnoTanishq/DSA/tree/master/0648-replace-words) |
+| [0677-map-sum-pairs](https://github.com/TechnoTanishq/DSA/tree/master/0677-map-sum-pairs) |
 | [0678-valid-parenthesis-string](https://github.com/TechnoTanishq/DSA/tree/master/0678-valid-parenthesis-string) |
 | [0696-count-binary-substrings](https://github.com/TechnoTanishq/DSA/tree/master/0696-count-binary-substrings) |
 | [0856-score-of-parentheses](https://github.com/TechnoTanishq/DSA/tree/master/0856-score-of-parentheses) |
@@ -506,6 +508,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/TechnoTanishq/DSA/tree/master/0208-implement-trie-prefix-tree) |
 | [0307-range-sum-query-mutable](https://github.com/TechnoTanishq/DSA/tree/master/0307-range-sum-query-mutable) |
+| [0677-map-sum-pairs](https://github.com/TechnoTanishq/DSA/tree/master/0677-map-sum-pairs) |
 | [1352-product-of-the-last-k-numbers](https://github.com/TechnoTanishq/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 ## Sqrt Decomposition
 |  |
@@ -576,4 +579,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/TechnoTanishq/DSA/tree/master/0208-implement-trie-prefix-tree) |
 | [0648-replace-words](https://github.com/TechnoTanishq/DSA/tree/master/0648-replace-words) |
+| [0677-map-sum-pairs](https://github.com/TechnoTanishq/DSA/tree/master/0677-map-sum-pairs) |
 <!---LeetCode Topics End-->
