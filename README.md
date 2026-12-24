@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/TechnoTanishq/DSA/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/TechnoTanishq/DSA/tree/master/0014-longest-common-prefix) |
 | [0046-permutations](https://github.com/TechnoTanishq/DSA/tree/master/0046-permutations) |
+| [0049-group-anagrams](https://github.com/TechnoTanishq/DSA/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/TechnoTanishq/DSA/tree/master/0053-maximum-subarray) |
 | [0079-word-search](https://github.com/TechnoTanishq/DSA/tree/master/0079-word-search) |
 | [0128-longest-consecutive-sequence](https://github.com/TechnoTanishq/DSA/tree/master/0128-longest-consecutive-sequence) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/TechnoTanishq/DSA/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/TechnoTanishq/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0208-implement-trie-prefix-tree](https://github.com/TechnoTanishq/DSA/tree/master/0208-implement-trie-prefix-tree) |
 | [0491-non-decreasing-subsequences](https://github.com/TechnoTanishq/DSA/tree/master/0491-non-decreasing-subsequences) |
@@ -131,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/TechnoTanishq/DSA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/TechnoTanishq/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0038-count-and-say](https://github.com/TechnoTanishq/DSA/tree/master/0038-count-and-say) |
+| [0049-group-anagrams](https://github.com/TechnoTanishq/DSA/tree/master/0049-group-anagrams) |
 | [0071-simplify-path](https://github.com/TechnoTanishq/DSA/tree/master/0071-simplify-path) |
 | [0079-word-search](https://github.com/TechnoTanishq/DSA/tree/master/0079-word-search) |
 | [0097-interleaving-string](https://github.com/TechnoTanishq/DSA/tree/master/0097-interleaving-string) |
@@ -354,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/TechnoTanishq/DSA/tree/master/0049-group-anagrams) |
 | [0179-largest-number](https://github.com/TechnoTanishq/DSA/tree/master/0179-largest-number) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/TechnoTanishq/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0720-longest-word-in-dictionary](https://github.com/TechnoTanishq/DSA/tree/master/0720-longest-word-in-dictionary) |
