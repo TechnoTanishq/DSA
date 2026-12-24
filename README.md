@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/TechnoTanishq/DSA/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/TechnoTanishq/DSA/tree/master/0014-longest-common-prefix) |
 | [0046-permutations](https://github.com/TechnoTanishq/DSA/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/TechnoTanishq/DSA/tree/master/0053-maximum-subarray) |
 | [0079-word-search](https://github.com/TechnoTanishq/DSA/tree/master/0079-word-search) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/TechnoTanishq/DSA/tree/master/0014-longest-common-prefix) |
 | [0022-generate-parentheses](https://github.com/TechnoTanishq/DSA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/TechnoTanishq/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0038-count-and-say](https://github.com/TechnoTanishq/DSA/tree/master/0038-count-and-say) |
@@ -587,6 +589,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Trie
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/TechnoTanishq/DSA/tree/master/0014-longest-common-prefix) |
 | [0208-implement-trie-prefix-tree](https://github.com/TechnoTanishq/DSA/tree/master/0208-implement-trie-prefix-tree) |
 | [0648-replace-words](https://github.com/TechnoTanishq/DSA/tree/master/0648-replace-words) |
 | [0677-map-sum-pairs](https://github.com/TechnoTanishq/DSA/tree/master/0677-map-sum-pairs) |
