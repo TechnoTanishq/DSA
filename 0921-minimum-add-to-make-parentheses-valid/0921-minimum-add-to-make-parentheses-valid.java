@@ -1,22 +1,22 @@
 class Solution {
     public int minAddToMakeValid(String s) {
-        int n = s.length();
-        int counter = 0 ;
-        int cur = 0 ;
+        int count = 0 ;
+        int cur = 0;
 
         for(char ch : s.toCharArray()){
-            if(ch == '('){
+            if(ch=='('){
                 cur++;
             }
             else{
                 cur--;
+
                 if(cur < 0){
-                    counter++;
                     cur++;
+                    count++;
                 }
             }
         }
 
-        return counter + cur;
+        return cur + count;
     }
 }
