@@ -1,40 +1,28 @@
 class Solution {
     public int numSubarraysWithSum(int[] nums, int goal) {
-            int res = getSum(nums,goal)-getSum(nums,goal-1);
-            return res;
+        int ans = getCount(nums , goal) - getCount(nums , goal - 1);
+        return ans ;
     }
-    
-    public int getSum(int[] nums,int goal){
-        if(goal < 0)return 0;
-        int r=0;
-        int l=0;
-        int sum=0;
-        int counter=0;
 
-        while(r < nums.length){
-            sum+=nums[r];
-            while(sum > goal){
-                sum = sum - nums[l];
-                l=l+1;
+    public int getCount(int[] nums , int goal ){
+        int left = 0 ;
+        int right = 0 ;
+        int n = nums.length;
+        int count = 0 ;
+        int sum = 0 ;
+
+        while(right < n){
+            if (goal < 0) return 0;
+            sum += nums[right];
+            while(left < n && sum > goal){
+                sum = sum - nums[left];
+                left++;
             }
-            counter +=(r-l+1);
-            r++;
+            count += (right - left + 1);
+            right++;
         }
 
-        return counter;
+        return count ;
+
     }
 }
-//brute force - O(n square)
-//         int n = nums.length;
-//         int counter=0;
-
-//         for(int i = 0 ; i < n ; i++){
-//             int sum = 0 ;
-//             for(int j = i ; j < n ;j++){
-//                 sum = sum + nums[j];
-//                 if(sum==goal){
-//                 counter+=1;
-//                 }
-//             }
-//         }
-//         return counter;
