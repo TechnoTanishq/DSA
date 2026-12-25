@@ -23,13 +23,14 @@ class Solution {
         }
 
         //removing the extra counts 
-        
+        int i = sb.length() - 1;
 
-       for (int i = sb.length() - 1; i >= 0 && count > 0; i--) {
-            if (sb.charAt(i) == '(') {
-                sb.deleteCharAt(i);
-                count--;
-            }
+        while(i >= 0 && count > 0){
+           if(sb.charAt(i)=='('){
+            sb.deleteCharAt(i);
+            count--;
+           }
+           i--;
         }
 
         return sb.toString();
