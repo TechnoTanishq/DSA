@@ -185,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/TechnoTanishq/DSA/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2719-count-of-integers](https://github.com/TechnoTanishq/DSA/tree/master/2719-count-of-integers) |
 | [2801-count-stepping-numbers-in-range](https://github.com/TechnoTanishq/DSA/tree/master/2801-count-stepping-numbers-in-range) |
+| [2810-faulty-keyboard](https://github.com/TechnoTanishq/DSA/tree/master/2810-faulty-keyboard) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/TechnoTanishq/DSA/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/TechnoTanishq/DSA/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3498-reverse-degree-of-a-string](https://github.com/TechnoTanishq/DSA/tree/master/3498-reverse-degree-of-a-string) |
@@ -369,6 +370,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/TechnoTanishq/DSA/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/TechnoTanishq/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/TechnoTanishq/DSA/tree/master/2295-replace-elements-in-an-array) |
+| [2810-faulty-keyboard](https://github.com/TechnoTanishq/DSA/tree/master/2810-faulty-keyboard) |
 | [3360-stone-removal-game](https://github.com/TechnoTanishq/DSA/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/TechnoTanishq/DSA/tree/master/3498-reverse-degree-of-a-string) |
 ## Longest Increasing Subsequence
