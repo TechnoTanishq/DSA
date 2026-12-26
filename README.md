@@ -157,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/TechnoTanishq/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/TechnoTanishq/DSA/tree/master/0443-string-compression) |
 | [0451-sort-characters-by-frequency](https://github.com/TechnoTanishq/DSA/tree/master/0451-sort-characters-by-frequency) |
+| [0541-reverse-string-ii](https://github.com/TechnoTanishq/DSA/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/TechnoTanishq/DSA/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/TechnoTanishq/DSA/tree/master/0647-palindromic-substrings) |
 | [0648-replace-words](https://github.com/TechnoTanishq/DSA/tree/master/0648-replace-words) |
@@ -336,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/TechnoTanishq/DSA/tree/master/0011-container-with-most-water) |
 | [0443-string-compression](https://github.com/TechnoTanishq/DSA/tree/master/0443-string-compression) |
+| [0541-reverse-string-ii](https://github.com/TechnoTanishq/DSA/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/TechnoTanishq/DSA/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/TechnoTanishq/DSA/tree/master/0647-palindromic-substrings) |
 | [0696-count-binary-substrings](https://github.com/TechnoTanishq/DSA/tree/master/0696-count-binary-substrings) |
