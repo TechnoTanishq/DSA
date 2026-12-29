@@ -198,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2810-faulty-keyboard](https://github.com/TechnoTanishq/DSA/tree/master/2810-faulty-keyboard) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/TechnoTanishq/DSA/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/TechnoTanishq/DSA/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3407-substring-matching-pattern](https://github.com/TechnoTanishq/DSA/tree/master/3407-substring-matching-pattern) |
 | [3498-reverse-degree-of-a-string](https://github.com/TechnoTanishq/DSA/tree/master/3498-reverse-degree-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/TechnoTanishq/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/TechnoTanishq/DSA/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -677,4 +678,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/TechnoTanishq/DSA/tree/master/0139-word-break) |
+## String Matching
+|  |
+| ------- |
+| [3407-substring-matching-pattern](https://github.com/TechnoTanishq/DSA/tree/master/3407-substring-matching-pattern) |
 <!---LeetCode Topics End-->
