@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/TechnoTanishq/DSA/tree/master/0053-maximum-subarray) |
 | [0079-word-search](https://github.com/TechnoTanishq/DSA/tree/master/0079-word-search) |
 | [0128-longest-consecutive-sequence](https://github.com/TechnoTanishq/DSA/tree/master/0128-longest-consecutive-sequence) |
+| [0139-word-break](https://github.com/TechnoTanishq/DSA/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/TechnoTanishq/DSA/tree/master/0152-maximum-product-subarray) |
 | [0179-largest-number](https://github.com/TechnoTanishq/DSA/tree/master/0179-largest-number) |
 | [0200-number-of-islands](https://github.com/TechnoTanishq/DSA/tree/master/0200-number-of-islands) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/TechnoTanishq/DSA/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/TechnoTanishq/DSA/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/TechnoTanishq/DSA/tree/master/0128-longest-consecutive-sequence) |
+| [0139-word-break](https://github.com/TechnoTanishq/DSA/tree/master/0139-word-break) |
 | [0208-implement-trie-prefix-tree](https://github.com/TechnoTanishq/DSA/tree/master/0208-implement-trie-prefix-tree) |
 | [0424-longest-repeating-character-replacement](https://github.com/TechnoTanishq/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/TechnoTanishq/DSA/tree/master/0451-sort-characters-by-frequency) |
@@ -157,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/TechnoTanishq/DSA/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/TechnoTanishq/DSA/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/TechnoTanishq/DSA/tree/master/0097-interleaving-string) |
+| [0139-word-break](https://github.com/TechnoTanishq/DSA/tree/master/0139-word-break) |
 | [0179-largest-number](https://github.com/TechnoTanishq/DSA/tree/master/0179-largest-number) |
 | [0208-implement-trie-prefix-tree](https://github.com/TechnoTanishq/DSA/tree/master/0208-implement-trie-prefix-tree) |
 | [0224-basic-calculator](https://github.com/TechnoTanishq/DSA/tree/master/0224-basic-calculator) |
@@ -210,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/TechnoTanishq/DSA/tree/master/0053-maximum-subarray) |
 | [0091-decode-ways](https://github.com/TechnoTanishq/DSA/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/TechnoTanishq/DSA/tree/master/0097-interleaving-string) |
+| [0139-word-break](https://github.com/TechnoTanishq/DSA/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/TechnoTanishq/DSA/tree/master/0152-maximum-product-subarray) |
 | [0221-maximal-square](https://github.com/TechnoTanishq/DSA/tree/master/0221-maximal-square) |
 | [0233-number-of-digit-one](https://github.com/TechnoTanishq/DSA/tree/master/0233-number-of-digit-one) |
@@ -523,6 +527,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0139-word-break](https://github.com/TechnoTanishq/DSA/tree/master/0139-word-break) |
 | [0241-different-ways-to-add-parentheses](https://github.com/TechnoTanishq/DSA/tree/master/0241-different-ways-to-add-parentheses) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/TechnoTanishq/DSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## DP on Trees
@@ -651,6 +656,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/TechnoTanishq/DSA/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/TechnoTanishq/DSA/tree/master/0139-word-break) |
 | [0208-implement-trie-prefix-tree](https://github.com/TechnoTanishq/DSA/tree/master/0208-implement-trie-prefix-tree) |
 | [0648-replace-words](https://github.com/TechnoTanishq/DSA/tree/master/0648-replace-words) |
 | [0677-map-sum-pairs](https://github.com/TechnoTanishq/DSA/tree/master/0677-map-sum-pairs) |
@@ -667,4 +673,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/TechnoTanishq/DSA/tree/master/0279-perfect-squares) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/TechnoTanishq/DSA/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
