@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/TechnoTanishq/DSA/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/TechnoTanishq/DSA/tree/master/0053-maximum-subarray) |
 | [0079-word-search](https://github.com/TechnoTanishq/DSA/tree/master/0079-word-search) |
+| [0120-triangle](https://github.com/TechnoTanishq/DSA/tree/master/0120-triangle) |
 | [0128-longest-consecutive-sequence](https://github.com/TechnoTanishq/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/TechnoTanishq/DSA/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/TechnoTanishq/DSA/tree/master/0152-maximum-product-subarray) |
@@ -215,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/TechnoTanishq/DSA/tree/master/0053-maximum-subarray) |
 | [0091-decode-ways](https://github.com/TechnoTanishq/DSA/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/TechnoTanishq/DSA/tree/master/0097-interleaving-string) |
+| [0120-triangle](https://github.com/TechnoTanishq/DSA/tree/master/0120-triangle) |
 | [0139-word-break](https://github.com/TechnoTanishq/DSA/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/TechnoTanishq/DSA/tree/master/0152-maximum-product-subarray) |
 | [0221-maximal-square](https://github.com/TechnoTanishq/DSA/tree/master/0221-maximal-square) |
