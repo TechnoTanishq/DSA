@@ -543,6 +543,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/TechnoTanishq/DSA/tree/master/0023-merge-k-sorted-lists) |
 | [0053-maximum-subarray](https://github.com/TechnoTanishq/DSA/tree/master/0053-maximum-subarray) |
 | [0307-range-sum-query-mutable](https://github.com/TechnoTanishq/DSA/tree/master/0307-range-sum-query-mutable) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/TechnoTanishq/DSA/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -575,6 +576,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/TechnoTanishq/DSA/tree/master/0023-merge-k-sorted-lists) |
 | [0451-sort-characters-by-frequency](https://github.com/TechnoTanishq/DSA/tree/master/0451-sort-characters-by-frequency) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/TechnoTanishq/DSA/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/TechnoTanishq/DSA/tree/master/1882-process-tasks-using-servers) |
@@ -687,4 +689,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3407-substring-matching-pattern](https://github.com/TechnoTanishq/DSA/tree/master/3407-substring-matching-pattern) |
+## Linked List
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/TechnoTanishq/DSA/tree/master/0023-merge-k-sorted-lists) |
+## Merge Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/TechnoTanishq/DSA/tree/master/0023-merge-k-sorted-lists) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/TechnoTanishq/DSA/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
