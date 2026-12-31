@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/TechnoTanishq/DSA/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/TechnoTanishq/DSA/tree/master/0053-maximum-subarray) |
 | [0079-word-search](https://github.com/TechnoTanishq/DSA/tree/master/0079-word-search) |
+| [0088-merge-sorted-array](https://github.com/TechnoTanishq/DSA/tree/master/0088-merge-sorted-array) |
 | [0120-triangle](https://github.com/TechnoTanishq/DSA/tree/master/0120-triangle) |
 | [0128-longest-consecutive-sequence](https://github.com/TechnoTanishq/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/TechnoTanishq/DSA/tree/master/0139-word-break) |
@@ -368,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/TechnoTanishq/DSA/tree/master/0011-container-with-most-water) |
+| [0088-merge-sorted-array](https://github.com/TechnoTanishq/DSA/tree/master/0088-merge-sorted-array) |
 | [0443-string-compression](https://github.com/TechnoTanishq/DSA/tree/master/0443-string-compression) |
 | [0541-reverse-string-ii](https://github.com/TechnoTanishq/DSA/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/TechnoTanishq/DSA/tree/master/0567-permutation-in-string) |
@@ -413,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/TechnoTanishq/DSA/tree/master/0049-group-anagrams) |
+| [0088-merge-sorted-array](https://github.com/TechnoTanishq/DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/TechnoTanishq/DSA/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/TechnoTanishq/DSA/tree/master/0179-largest-number) |
 | [0229-majority-element-ii](https://github.com/TechnoTanishq/DSA/tree/master/0229-majority-element-ii) |
