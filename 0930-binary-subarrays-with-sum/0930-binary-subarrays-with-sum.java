@@ -1,28 +1,28 @@
 class Solution {
     public int numSubarraysWithSum(int[] nums, int goal) {
-        int ans = getCount(nums , goal) - getCount(nums , goal - 1);
-        return ans ;
+        return solve(nums, goal ) - solve(nums,goal -1 );
     }
 
-    public int getCount(int[] nums , int goal ){
-        int left = 0 ;
-        int right = 0 ;
+    public int solve(int[] nums , int goal){
+        if(goal < 0)return 0;
+        
         int n = nums.length;
-        int count = 0 ;
+        int low = 0 ;
+        int high = 0 ;
         int sum = 0 ;
+        int count = 0 ;
 
-        while(right < n){
-            if (goal < 0) return 0;
-            sum += nums[right];
-            while(left < n && sum > goal){
-                sum = sum - nums[left];
-                left++;
+        while(high < n){
+            sum += nums[high];
+           
+            while(low <= high && sum > goal){
+                sum -= nums[low];
+                low++;
             }
-            count += (right - left + 1);
-            right++;
+            count = count + (high-low + 1);
+            high++;
         }
 
-        return count ;
-
+        return count;
     }
 }
