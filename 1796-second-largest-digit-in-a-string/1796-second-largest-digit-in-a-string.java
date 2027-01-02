@@ -8,7 +8,6 @@ class Solution {
             char ch = s.charAt(i);
             if(Character.isDigit(ch)){
                 int digit = ch-'0';
-                System.out.println(digit);
                 if(digit > max1){
                     max2 = max1;
                     max1 = digit;
@@ -18,9 +17,6 @@ class Solution {
                 }
             }
         }
-
-        System.out.println(max1);
-        System.out.println(max2);
 
         if(max2 == Integer.MIN_VALUE){
             return -1;
